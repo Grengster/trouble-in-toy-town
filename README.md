@@ -2,10 +2,10 @@
 
 A party game for 2 to 12 toys in a bedroom. Some of them are secretly Defects.
 
-This is a test version. Everybody who wants to play together needs the same one. The newest is from 27 December 2026, and [its page](https://github.com/Grengster/trouble-in-toy-town/releases/latest) says what is new.
+This is a test version. Everybody who wants to play together needs the same one. The newest is from 30 December 2026, and [its page](https://github.com/Grengster/trouble-in-toy-town/releases/latest) says what is new.
 
-- **[Download for Windows](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Windows.zip)** (439 MB)
-- **[Download for Mac](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Mac.zip)** (434 MB, only Macs with Apple's own chips, macOS 12 or newer)
+- **[Download for Windows](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Windows.zip)** (484 MB)
+- **[Download for Mac](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Mac.zip)** (479 MB, only Macs with Apple's own chips, macOS 12 or newer)
 
 ## Start it on Windows
 1. Right-click the zip and choose "Extract All". The game does not start from inside the zip.
