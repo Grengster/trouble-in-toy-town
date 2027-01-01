@@ -2,10 +2,10 @@
 
 A party game for 2 to 12 toys in a bedroom. Some of them are secretly Defects.
 
-This is a test version. Everybody who wants to play together needs the same one. The newest is version 0.8.0 from 31 December 2026, and [its page](https://github.com/Grengster/trouble-in-toy-town/releases/latest) says what is new.
+This is a test version. Everybody who wants to play together needs the same one. The newest is version 0.9.0 from 1 January 2027, and [its page](https://github.com/Grengster/trouble-in-toy-town/releases/latest) says what is new.
 
-- **[Download for Windows](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Windows.zip)** (484 MB)
-- **[Download for Mac](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Mac.zip)** (479 MB, only Macs with Apple's own chips, macOS 12 or newer)
+- **[Download for Windows](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Windows.zip)** (479 MB)
+- **[Download for Mac](https://github.com/Grengster/trouble-in-toy-town/releases/latest/download/Trouble-in-Toy-Town-Mac.zip)** (474 MB, only Macs with Apple's own chips, macOS 12 or newer)
 
 ## Start it on Windows
 1. Right-click the zip and choose "Extract All". The game does not start from inside the zip.
@@ -13,9 +13,16 @@ This is a test version. Everybody who wants to play together needs the same one.
 3. Windows may show a blue box, "Windows protected your PC", because the game is not signed by a known publisher. If you trust whoever sent you here: "More info", then "Run anyway".
 
 ## Start it on a Mac
-Unpack the zip and open `Trouble in Toy Town.app`. If the Mac refuses because the developer is unknown: System Settings, Privacy & Security, "Open Anyway".
+Unpack the zip, move `Trouble in Toy Town.app` to Applications and open it there. If the Mac refuses because the developer is unknown: System Settings, Privacy & Security, "Open Anyway".
 
 `HOW-TO-PLAY.txt` in the same folder explains how to play together, with Steam or without, and which keys there are.
 
+## Updates
+From version 0.9.0 on the game updates itself: when it starts, it looks here for a newer version, loads it in the background and asks you to restart. If you press nothing after the start, it restarts by itself after a countdown, but never in a lobby or a round. If you have an older version, download the game once more by hand.
+
+To switch it off: Settings, Game, "Update automatically". The game still looks whether there is a new version, and loads it only when you say so.
+
+The game needs a folder it may write to, so please don't put it into "Program Files" on Windows.
+
 ## What it sends
-The game talks to the computer of whoever hosts, to Steam if you play with it, and to Vivox, Unity's service for voice chat. If you host over the internet without Steam, it also asks your router to let your friends in. It sends nothing else: no reports, no statistics. There are no accounts and no ads.
+The game talks to the computer of whoever hosts, to Steam if you play with it, and to Vivox, Unity's service for voice chat. If you host over the internet without Steam, it also asks your router to let your friends in. When it starts, it asks GitHub for a new version, and GitHub sees the internet address of your computer, as with every website. It sends nothing else: no reports, no statistics. There are no accounts and no ads.
